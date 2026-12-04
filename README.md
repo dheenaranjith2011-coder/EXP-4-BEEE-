@@ -1,145 +1,91 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| Name:DHEENADHAYA.S.R. | | Reg. No.:212225040073 | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| Date:4/12/2026 | | Batch / Section:26OD2200 | |
 
 ---
 
-## AIM
 
-To study the half wave and full wave bridge rectifiers with and without filter and to observe their input and output waveforms using Proteus.
+# AIM: To study the characteristics of half wave, full wave and bridge rectifier with and without filter and calculate the ripple factor, rectification efficiency and % regulation.
 
-## COMPONENTS AND EQUIPMENT REQUIRED
+COMPONENTS  AND  EQUIPMENT  REQUIRED:  Diodes,  Resistor,  Transformer,  Voltmeter, Ammeter, Breadboard and CRO.
 
-| S. No. | Components / Equipment |
-|:---:|:---|
-| 1 | Diodes |
-| 2 | Resistor (load) |
-| 3 | Capacitors (filter) |
-| 4 | Step-down transformer |
-| 5 | Voltmeter |
-| 6 | Ammeter |
-| 7 | Breadboard |
-| 8 | CRO |
-| 9 | Connecting wires |
-| 10 | Simulation software – Proteus Design Suite |
+# THEORY: Rectifier changes ac to dc and it is an essential part of power supply. The unique property of a diode, permitting the current to flow in one direction, is utilised in rectifiers.
 
-## THEORY
+# Half Wave Rectifier
 
-A rectifier changes AC to DC and is an essential part of a power supply. The unique property of a diode, permitting current to flow in only one direction, is utilised in rectifiers.
 
-### Half wave rectifier
+Mains power supply is applied at the primary of the step-down transformer. All the positive half cycles of the stepped down ac supply pass through the diode and all the negative half cycles get eliminated. Peak value of the output voltage is less than the peak value of the input voltage by 0.6V because of the voltage drop across the diode.
+For a half wave rectifier, Vrms = Vm/2 and Vdc = Vm/π: where Vrms = rms value of input, Vdc = Average value of input and Vm = peak value of output.
 
-Mains supply is applied to the primary of the step-down transformer. All the positive half cycles of the stepped-down AC supply pass through the diode and all the negative half cycles are eliminated. The peak value of the output voltage is less than the peak value of the input voltage by about 0.6 V because of the voltage drop across the diode. For a half wave rectifier, **Vrms = Vm/2** and **Vdc = Vm/π**, where Vrms is the RMS value of the output, Vdc is the average value of the output and Vm is the peak value of the output.
 
-### Full wave bridge rectifier
+# Full Wave Rectifier
+During the positive half cycle of the transformer secondary voltage, diode     is forward biased and      is reverse biased. So a current flows through the diode     , load resistor      and upper half of the transformer  winding.  During  the  negative  half  cycle,  diode       becomes  forward  biased  and becomes reverse biased. The current then flows through the diode     , load resistor      and lower half of the transformer winding. Current flows through the load resistor in the same direction during both the half cycles. Peak value of the output voltage is less than the peak value of the input voltage by 0.6V
+because of the voltage drop across the diode.
+During the positive half cycle of the secondary voltage, diodes      and      are forward biased and diodes and      are reverse biased. Therefore, current flows through the secondary winding, diode     , load resistor
+and diode     . During the negative half cycle,      and      are forward biased and diodes      and      are reverse biased. Therefore, current flows through the secondary winding, diode     . Load resistor       During both the half cycles, the current flows through the load resistor in the same direction. Peak value of the output voltage is less than the peak value of the input voltage by 1.2V due to the voltage drop across two diodes. The ripple factor of the bridge rectifier is the same as that of full wave rectifier.
+All rectifier outputs contain considerable amount of ripple in addition to the DC component. In order to avoid AC components, a filter is connected at the output of the rectifier.
 
-During the positive half cycle of the secondary voltage, diodes D1 and D3 are forward biased and D2 and D4 are reverse biased, so current flows through the secondary winding, D1, the load resistor and D3. During the negative half cycle, D2 and D4 are forward biased and D1 and D3 are reverse biased, so current flows through the secondary winding, D2, the load resistor and D4. In both half cycles the current through the load resistor is in the same direction. The peak output voltage is less than the peak input voltage by about 1.2 V due to the drop across two diodes. For a full wave bridge rectifier, **Vrms = Vm/√2** and **Vdc = 2Vm/π**.
+Capacitor input filter, choke input filter, RC, CRC, LC, and CLC filters are the usually used filters. Capacitor input filter is the simplest and cheapest. A high value capacitor C is connected in shunt with the load resistor     . Capacitor charges to peak voltage      when the half cycle appears at the output. After the peak value is passed, the capacitor discharges through the load resistor slowly since the diode is reverse biased by the capacitor voltage. Before the capacitor voltage drops substantially, next output cycle arrives and the capacitor recharges to peak.
 
-### Filters
+# Rectifier Efficiency
 
-All rectifier outputs contain a considerable amount of ripple in addition to the DC component. To remove the AC components, a filter is connected at the output of the rectifier. Capacitor input, choke input, RC, CRC, LC and CLC filters are commonly used; the capacitor input filter is the simplest and cheapest. A high-value capacitor C is connected in shunt with the load resistor RL. The capacitor charges to the peak voltage when a half cycle appears at the output. After the peak, the capacitor discharges slowly through RL, since the diode is reverse biased by the capacitor voltage. Before the capacitor voltage drops substantially, the next output cycle arrives and the capacitor recharges to the peak.
+Rectifier efficiency is defined as the ratio of DC output power to the input power from the AC supply. Even with ideal rectifiers with no losses, the efficiency is less than 100% because some of the output power is AC power rather than DC which manifests as ripple superimposed on the DC waveform.
+PROCEDURE:
 
-## PROCEDURE
+1.   Wire up the half wave rectifier circuit without capacitor after testing all the components.
 
-1. Wire up the half wave rectifier circuit without capacitor after testing all the components.
-2. Switch on the mains supply. Observe the transformer secondary voltage waveform and the output voltage waveform across the load resistor simultaneously on the CRO.
-3. Connect the capacitor filter across the load and observe the waveforms. Repeat for different capacitor values.
-4. Repeat the above steps for the full wave bridge rectifier.
-5. Simulate both rectifiers, with and without filter, in Proteus and capture the input and output waveforms on the virtual oscilloscope.
+2.   Switch on the main supply. Observe the transformer secondary voltage waveform and output voltage waveform across the load resistor, simultaneously on the CRO screen. Note down       and calculate
+3.   Connect the capacitor filter and observe the waveforms. Note down and calculate ripple factor, rectifier efficiency and %regulation using the expressions. Repeat for different capacitor values.
+4.   Repeat the above steps for full wave and bridge rectifiers.
 
-## CIRCUIT DIAGRAMS
+# CIRCUIT DIAGRAMS
 
-### Half wave rectifier without filter
+Half wave rectifier with filter:
+<img width="1385" height="515" alt="Half wave 1" src="https://github.com/user-attachments/assets/cb9df481-8ddf-4f0f-9cd2-ab4cff9aaaef" />
 
-*[ Insert the half wave rectifier without filter circuit diagram here ]*
+Half wave rectifier without filter:
+<img width="1361" height="518" alt="Half wave 2" src="https://github.com/user-attachments/assets/58802a34-c1d8-40c7-932f-5595e7414b2f" />
 
-**Figure 1:** Half wave rectifier without filter
 
-### Half wave rectifier with filter
+Bridge rectifier with filter:
+<img width="1429" height="698" alt="full wave 1" src="https://github.com/user-attachments/assets/b6c144bf-2ce2-4fd7-92a3-3825f9faef1d" />
 
-*[ Insert the half wave rectifier with filter circuit diagram here ]*
+Bridge rectifier without filter:
+<img width="1556" height="689" alt="Full wave 2" src="https://github.com/user-attachments/assets/3bf76815-f62e-44ac-a55e-cbf700ae1bb8" />
 
-**Figure 2:** Half wave rectifier with filter
 
-### Full wave bridge rectifier without filter
+TABULAR COLUMN:
 
-*[ Insert the full wave bridge rectifier without filter circuit diagram here ]*
+Half wave rectifier:
+<img width="1482" height="1096" alt="Half wave table" src="https://github.com/user-attachments/assets/d6d79a83-93f9-4cad-a85c-ccf19152c1ec" />
 
-**Figure 3:** Full wave bridge rectifier without filter
 
-### Full wave bridge rectifier with filter
+Full wave rectifier:
+<img width="1459" height="940" alt="Full wave table" src="https://github.com/user-attachments/assets/b952a4ee-caa0-44d4-bf14-bdcdae196aff" />
 
-*[ Insert the full wave bridge rectifier with filter circuit diagram here ]*
 
-**Figure 4:** Full wave bridge rectifier with filter
 
-## SIMULATION AND WAVEFORMS USING PROTEUS
 
-Build each rectifier in Proteus, with and without the capacitor filter. Use the virtual oscilloscope to display the input (secondary) and output waveforms together, and paste the screenshots below.
+# WAVEFORM:
 
-### Half wave rectifier without filter – waveform
+Half wave Rectifier with filter:
+<img width="1084" height="680" alt="Wveform half 1" src="https://github.com/user-attachments/assets/48815377-c040-4a47-ab1b-2f49b2868c3d" />
 
-*[ Paste the Proteus half wave rectifier without filter waveform screenshot here ]*
+Half wave Rectifier without filter:
+<img width="1021" height="659" alt="Waveform half 2" src="https://github.com/user-attachments/assets/cc28127a-0d9d-418c-9eee-563d66b950d1" />
 
-**Figure 5:** Proteus waveform – half wave rectifier without filter
+Full wave Rectifier with filter:
+<img width="1056" height="714" alt="waveform full 1" src="https://github.com/user-attachments/assets/7026c865-8d0e-4dc4-b859-8143c91e8636" />
 
-### Half wave rectifier with filter – waveform
+Full wave Rectifier without filter:
+<img width="1035" height="642" alt="waveform full 2" src="https://github.com/user-attachments/assets/ceaa6af2-98df-4822-b224-544b17633b10" />
 
-*[ Paste the Proteus half wave rectifier with filter waveform screenshot here ]*
 
-**Figure 6:** Proteus waveform – half wave rectifier with filter
 
-### Full wave bridge rectifier without filter – waveform
 
-*[ Paste the Proteus full wave bridge rectifier without filter waveform screenshot here ]*
 
-**Figure 7:** Proteus waveform – full wave bridge rectifier without filter
+# RESULT:
 
-### Full wave bridge rectifier with filter – waveform
-
-*[ Paste the Proteus full wave bridge rectifier with filter waveform screenshot here ]*
-
-**Figure 8:** Proteus waveform – full wave bridge rectifier with filter
-
-## FORMULAE
-
-### A. Half wave rectifier
-
-- Average (DC) voltage: **Vdc = Vm / π**
-- Average (DC) current: **Idc = Im / π**
-- RMS voltage: **Vrms = Vm / 2**
-- RMS current: **Irms = Im / 2**
-- Ripple factor: **γ = √[(Vrms / Vdc)² − 1] = 1.21**
-- Rectification efficiency: **η = Pdc / Pac × 100 = (Idc² RL) / (Irms² RL) × 100 = 40.6 %**
-- Form factor: **FF = Vrms / Vdc = 1.57**
-- Peak factor: **PF = Vm / Vrms = 2**
-- Peak inverse voltage: **PIV = Vm**
-
-### B. Full wave bridge rectifier
-
-- Average (DC) voltage: **Vdc = 2Vm / π**
-- Average (DC) current: **Idc = 2Im / π**
-- RMS voltage: **Vrms = Vm / √2**
-- RMS current: **Irms = Im / √2**
-- Ripple factor: **γ = √[(Vrms / Vdc)² − 1] = 0.482**
-- Rectification efficiency: **η = Pdc / Pac × 100 = (Idc² RL) / (Irms² RL) × 100 = 81.2 %**
-- Form factor: **FF = Vrms / Vdc = 1.11**
-- Peak factor: **PF = Vm / Vrms = √2 = 1.414**
-- Peak inverse voltage: **PIV = Vm**
-
-### C. With capacitor filter
-
-- Half wave: **γ = 1 / (2√3 f C RL)**
-- Full wave bridge: **γ = 1 / (4√3 f C RL)**
-
-### D. Regulation
-
-- **% Regulation = (VNL − VFL) / VFL × 100**
-
-Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load resistance; f – supply frequency (50 Hz); C – filter capacitance; VNL – no-load voltage; VFL – full-load voltage.
-
-## RESULT
-
-Thus, the input and output waveforms of the half wave and full wave bridge rectifiers with and without filter were observed using Proteus.
+Input and Output waveforms of a half and full bridge-wave with /without filter are observed and plotted.
